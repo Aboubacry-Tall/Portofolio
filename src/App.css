@@ -1,0 +1,50 @@
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.read-the-docs {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  color: #111;
+  font-size: 0.875rem;
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .read-the-docs {
+    position: static;
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1rem;
+  }
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+

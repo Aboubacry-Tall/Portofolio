@@ -1,0 +1,234 @@
+/* Modern About Me Section */
+.aboutme-section {
+  padding: 4rem 2rem;
+  background: (135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+  min-height: 100vh;
+  max-width: 1000px;
+  text-align: left;
+  margin: 0 auto;
+  color: var(--text-primary);
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.aboutme-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 70% 80%, var(--glow-color) 0%, transparent 50%);
+  opacity: 0.3;
+  transition: opacity 0.5s ease;
+}
+
+.aboutme-section h2 {
+  font-size: clamp(2.5rem, 2vw, 3.5rem);
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+  font-weight: 350;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+  letter-spacing: -0.02em;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.aboutme-section p {
+  font-size: clamp(1.1rem, 3vw, 1.25rem);
+  line-height: 1.8;
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+  font-weight: 400;
+}
+
+.aboutme-section h3 {
+  font-size: clamp(1.5rem, 1.5vw, 2rem);
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s ease;
+  letter-spacing: -0.01em;
+}
+
+.aboutme-section ul {
+  list-style-type: none;
+  margin: 2rem 0;
+  padding: 0;
+  color: var(--text-primary);
+  position: relative;
+  z-index: 1;
+}
+
+.aboutme-section ul li {
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  margin-bottom: 1.25rem;
+  padding-left: 2rem;
+  position: relative;
+  line-height: 1.7;
+  transition: color 0.3s ease;
+  font-weight: 400;
+}
+
+.aboutme-section ul li::before {
+  content: "•";
+  color: var(--accent-primary);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.aboutme-section strong {
+  color: var(--accent-primary);
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Modern Button Styles */
+.modern-btn {
+  background: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  color: white;
+  font-size: clamp(1rem, 2.5vw, 1.1rem);
+  padding: 1rem 2.5rem;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 6px 20px var(--shadow-color);
+  position: relative;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.modern-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.5s;
+}
+
+.modern-btn:hover::before {
+  left: 100%;
+}
+
+.modern-btn:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, var(--accent-secondary) 0%, var(--accent-primary) 100%);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .aboutme-section {
+    padding: 3rem 1.5rem;
+    padding-top: 140px;
+    max-width: 900px;
+  }
+  
+  .aboutme-section h2 {
+    margin-bottom: 1.5rem;
+  }
+  
+  .aboutme-section p {
+    margin-bottom: 1.5rem;
+  }
+  
+  .aboutme-section h3 {
+    margin-top: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutme-section {
+    padding: 2rem 1rem;
+    padding-top: 160px;
+    text-align: center;
+  }
+  
+  .aboutme-section h2 {
+    font-size: clamp(2rem, 2vw, 3rem);
+    margin-bottom: 1.5rem;
+  }
+  
+  .aboutme-section p {
+    font-size: clamp(1rem, 3.5vw, 1.15rem);
+    margin-bottom: 1.5rem;
+  }
+  
+  .aboutme-section h3 {
+    font-size: clamp(1.25rem, 1.5vw, 1.75rem);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  .aboutme-section ul {
+    margin: 1.5rem 0;
+  }
+  
+  .aboutme-section ul li {
+    font-size: clamp(0.95rem, 3vw, 1.05rem);
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+  }
+  
+  .modern-btn {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .aboutme-section {
+    padding: 1.5rem 0.75rem;
+    padding-top: 140px;
+  }
+  
+  .aboutme-section h2 {
+    font-size: clamp(1.75rem, 2vw, 2.5rem);
+  }
+  
+  .aboutme-section p {
+    font-size: clamp(0.9rem, 4vw, 1rem);
+  }
+  
+  .aboutme-section h3 {
+    font-size: clamp(1.1rem, 1.5vw, 1.5rem);
+  }
+  
+  .aboutme-section ul li {
+    font-size: clamp(0.85rem, 4vw, 0.95rem);
+    padding-left: 1.25rem;
+  }
+  
+  .modern-btn {
+    padding: 0.7rem 1.8rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 320px) {
+  .aboutme-section {
+    padding: 1rem 0.5rem;
+  }
+  
+  .aboutme-section ul li {
+    padding-left: 1rem;
+  }
+}

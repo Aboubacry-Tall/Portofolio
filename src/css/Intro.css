@@ -1,0 +1,62 @@
+.intro-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+/* Desktop layout - text on left, 3D canvas on right */
+@media (min-width: 1024px) {
+  .intro-section {
+    flex-direction: row;
+    padding: 0 2rem;
+  }
+  
+  /* Ensure text is first (left) and canvas is second (right) */
+  .intro-section > *:first-child {
+    order: 1;
+    flex: 1;
+  }
+  
+  .intro-section > *:last-child {
+    order: 2;
+    flex: 1;
+  }
+}
+
+/* Tablet layout - stacked */
+@media (max-width: 1023px) and (min-width: 769px) {
+  .intro-section {
+    flex-direction: column;
+    justify-content: center;
+    gap: 3rem;
+    padding: 0 1.5rem;
+  }
+}
+
+/* Mobile layout - stacked */
+@media (max-width: 768px) {
+  .intro-section {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+    padding-top: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-section {
+    gap: 1.5rem;
+    padding: 0.75rem;
+    padding-top: 100px;
+  }
+}
+
+/* Smooth transitions */
+.intro-section * {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
